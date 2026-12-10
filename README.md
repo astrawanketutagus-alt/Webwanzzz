@@ -1,2 +1,0 @@
-# Webwanzzz
-Tentangsya
